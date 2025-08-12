@@ -4,4 +4,6 @@ import env from '../utils/EnvValidation'
 
 const pgp = pgPromise();
 
-export const db = pgp({connectionString:env.DB_CONNECTION_STRING});
+export const db = pgp({connectionString:process.env.POSTGRES_PRISMA_URL});
+
+
